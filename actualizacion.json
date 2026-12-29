@@ -1,0 +1,10 @@
+{
+  "version": "8.5.4",
+  "archivo": "BuscaRelojesSal-8.5.4.brs",
+  "sha256": "60b382de57bd6c8a8aa76fd7e42957c6ce755b5707d929f9f324e34701969eaf",
+  "novedades": [
+    "Las actualizaciones se encuentran solas en GitHub",
+    "El instalador se crea bien, con su ventana de licencia",
+    "La ventana ya no aparece en blanco si se abre el programa mientras está arrancando"
+  ]
+}

@@ -18,6 +18,5 @@ En el programa, ve a **Ajustes**, pulsa **Buscar actualizaciones** y después **
 
 ## Qué es cada archivo
 
-- `.exe`: el instalador, para quien no tiene el programa.
-- `.brs`: la actualización. La descarga el propio programa, no hace falta abrirla.
-- «Source code»: lo añade GitHub solo y contiene únicamente esta página.
+- `.exe`, en Releases: el instalador, para quien no tiene el programa.
+- `actualizacion.json` y la carpeta `actualizaciones`: la última versión. La descarga el propio programa, no hace falta abrirla.
