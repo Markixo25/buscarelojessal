@@ -1,18 +1,33 @@
 {
-  "version": "8.7.0",
-  "archivo": "BuscaRelojesSal-8.7.0.brs",
-  "sha256": "0dfa4e4774d15bb6a0950de001279014aeb130c8bd18a05489e108a5fe9acdaf",
+  "version": "8.8.0",
+  "archivo": "BuscaRelojesSal-8.8.0.brs",
+  "sha256": "0f3e82af2baa9d73275fafcdd5a0e1b3996c7cd3942bbb6f5c659f90f140bc7a",
   "novedades": [
-    "Sara busca y aprende tiendas nuevas cuando se lo pides, en el Chat o en Ofertas: «busca tiendas nuevas en Italia», «añade la tienda X», «qué tiendas conoces»",
-    "Ofertas ya viene con 315 tiendas comprobadas (antes 49 en una instalación nueva), ordenadas por países",
-    "Cada versión trae de fábrica lo que Sara ha aprendido en sus estudios",
-    "Contesta primero que sí se pone a ello, y luego busca",
-    "Los resúmenes de lo aprendido ya no repiten frases vacías ni avisos de las tiendas",
-    "Nuevo: cuánto pedir por tu reloj, si aceptar una oferta, si sale a cuenta arreglarlo, cómo negociar, qué hacer si llega roto y los timos al vender",
-    "El botón de volver a la versión anterior lo tienen todos, y explica cuándo se activa",
-    "Busca mejor en internet y encuentra más precios"
+    "Sara junta lo que le dices en varios mensajes: «quiero un reloj», «automático», «unos 300 euros», «y de esos, cuál»",
+    "Entiende mejor cómo se habla: más de 100 respuestas nuevas y muchas formas distintas de preguntar lo mismo",
+    "Vender: te dice por cuánto anunciarlo según cómo esté y te escribe el anuncio",
+    "Avisos: «avísame cuando salga un Certina DS por menos de 200 €» y te lo dice con un mensaje de Windows",
+    "Mis relojes: lo que compras, lo que gastas y lo que ganas con cada uno, también contándoselo a Sara",
+    "Ofertas: fuera despieces, relojes de otra marca, de cuarzo cuando pides automático y los que están por revisar",
+    "Ofertas: con un tope de precio, además de los más baratos salen algunos más cerca de lo que pagarías",
+    "Preguntas generales: resume las webs con sus palabras y, si no lo aclaran, lo dice",
+    "Incluye lo que Sara ha aprendido y tiendas nuevas"
   ],
   "historial": [
+    {
+      "version": "8.8.0",
+      "novedades": [
+        "Sara junta lo que le dices en varios mensajes: «quiero un reloj», «automático», «unos 300 euros», «y de esos, cuál»",
+        "Entiende mejor cómo se habla: más de 100 respuestas nuevas y muchas formas distintas de preguntar lo mismo",
+        "Vender: te dice por cuánto anunciarlo según cómo esté y te escribe el anuncio",
+        "Avisos: «avísame cuando salga un Certina DS por menos de 200 €» y te lo dice con un mensaje de Windows",
+        "Mis relojes: lo que compras, lo que gastas y lo que ganas con cada uno, también contándoselo a Sara",
+        "Ofertas: fuera despieces, relojes de otra marca, de cuarzo cuando pides automático y los que están por revisar",
+        "Ofertas: con un tope de precio, además de los más baratos salen algunos más cerca de lo que pagarías",
+        "Preguntas generales: resume las webs con sus palabras y, si no lo aclaran, lo dice",
+        "Incluye lo que Sara ha aprendido y tiendas nuevas"
+      ]
+    },
     {
       "version": "8.7.0",
       "novedades": [
