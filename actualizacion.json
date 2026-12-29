@@ -1,15 +1,21 @@
 {
-  "version": "8.6.3",
-  "archivo": "BuscaRelojesSal-8.6.3.brs",
-  "sha256": "b542fb04476ac39817b0628b14c146d746d79dddb53d68c1c69cc7036601db60",
+  "version": "8.6.4",
+  "archivo": "BuscaRelojesSal-8.6.4.brs",
+  "sha256": "8bff433ec8110c918873d81818190632c29911d38b07f0fe228bcc945adf855a",
   "novedades": [
-    "Un solo botón «Buscar actualizaciones»: mira en tu ordenador y en GitHub, ya configurado, sin escribir nada",
-    "Al abrir el programa avisa si hay una versión nueva, con sus cambios, y tú decides si actualizar o dejarlo para luego",
-    "La licencia se recuerda: al actualizar o reinstalar ya no pide otra vez el usuario y la contraseña",
-    "Ofertas: se apartan movimientos, esferas, cajas, correas y brazaletes aunque el anuncio diga «reloj», y los que no funcionan",
-    "Ofertas: menos copias baratas; un anuncio muy por debajo de lo normal ya no se recomienda"
+    "El aviso de versión nueva sale cada vez que se abre el programa, también al volver a abrirlo desde los iconos ocultos",
+    "Ofertas: un Tudor ya no sale al buscar Rolex, y se apartan papeles de garantía y cajas de colección",
+    "Ofertas: las referencias modernas muy por debajo de su precio tienen que demostrar que son auténticas"
   ],
   "historial": [
+    {
+      "version": "8.6.4",
+      "novedades": [
+        "El aviso de versión nueva sale cada vez que se abre el programa, también al volver a abrirlo desde los iconos ocultos",
+        "Ofertas: un Tudor ya no sale al buscar Rolex, y se apartan papeles de garantía y cajas de colección",
+        "Ofertas: las referencias modernas muy por debajo de su precio tienen que demostrar que son auténticas"
+      ]
+    },
     {
       "version": "8.6.3",
       "novedades": [
