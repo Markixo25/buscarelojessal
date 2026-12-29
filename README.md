@@ -6,7 +6,7 @@ Programa para Windows que identifica relojes por foto, referencia o calibre, com
 
 Hace falta Windows de 64 bits y una **licencia** (usuario y contraseña).
 
-1. Entra en [Releases](../../releases/latest) y descarga el instalador, el archivo que termina en `.exe`.
+1. Pide el instalador y la licencia al autor del programa.
 2. Ábrelo y escribe el usuario y la contraseña de tu licencia.
 3. Elige la carpeta y pulsa **Instalar**.
 
@@ -18,5 +18,4 @@ En el programa, ve a **Ajustes**, pulsa **Buscar actualizaciones** y después **
 
 ## Qué es cada archivo
 
-- `.exe`, en Releases: el instalador, para quien no tiene el programa.
 - `actualizacion.json` y la carpeta `actualizaciones`: la última versión. La descarga el propio programa, no hace falta abrirla.
