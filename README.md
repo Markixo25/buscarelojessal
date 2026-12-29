@@ -6,15 +6,15 @@ Programa para Windows que identifica relojes por foto, referencia o calibre, com
 
 Hace falta Windows de 64 bits y una **licencia** (usuario y contraseña).
 
-1. [Descarga el instalador](https://github.com/Markixo25/buscarelojessal/releases/download/8.5.4/BuscaRelojesSal-Instalador-8.5.4.exe) (216 MB). La licencia te la da el autor del programa.
-2. Ábrelo y escribe el usuario y la contraseña de tu licencia.
+1. Abre la [última versión](../../releases/latest) y, en **Assets**, pulsa el archivo que termina en **.exe** (216 MB). La licencia te la da el autor del programa.
+2. Ábrelo y escribe el usuario y la contraseña de tu licencia. Con «Recordar en este ordenador» marcado, no te los vuelve a pedir.
 3. Elige la carpeta y pulsa **Instalar**.
 
 Windows puede avisar de que el editor es desconocido, porque el instalador no está firmado. La primera vez, Sara descarga su inteligencia, que ocupa varios GB.
 
 ## Actualizar
 
-En el programa, ve a **Ajustes**, pulsa **Buscar actualizaciones** y después **Instalar y reiniciar**. Tus conversaciones y tu biblioteca se conservan.
+Al abrirse, el programa mira si hay una versión nueva, enseña qué cambia y pregunta si quieres instalarla. También puedes mirarlo cuando quieras en **Ajustes**, con **Buscar actualizaciones**. Tus conversaciones, tu biblioteca y tu licencia se conservan.
 
 ## Qué es cada archivo
 

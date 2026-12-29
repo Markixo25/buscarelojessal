@@ -1,10 +1,32 @@
 {
-  "version": "8.5.4",
-  "archivo": "BuscaRelojesSal-8.5.4.brs",
-  "sha256": "60b382de57bd6c8a8aa76fd7e42957c6ce755b5707d929f9f324e34701969eaf",
+  "version": "8.6.3",
+  "archivo": "BuscaRelojesSal-8.6.3.brs",
+  "sha256": "b542fb04476ac39817b0628b14c146d746d79dddb53d68c1c69cc7036601db60",
   "novedades": [
-    "Las actualizaciones se encuentran solas en GitHub",
-    "El instalador se crea bien, con su ventana de licencia",
-    "La ventana ya no aparece en blanco si se abre el programa mientras está arrancando"
+    "Un solo botón «Buscar actualizaciones»: mira en tu ordenador y en GitHub, ya configurado, sin escribir nada",
+    "Al abrir el programa avisa si hay una versión nueva, con sus cambios, y tú decides si actualizar o dejarlo para luego",
+    "La licencia se recuerda: al actualizar o reinstalar ya no pide otra vez el usuario y la contraseña",
+    "Ofertas: se apartan movimientos, esferas, cajas, correas y brazaletes aunque el anuncio diga «reloj», y los que no funcionan",
+    "Ofertas: menos copias baratas; un anuncio muy por debajo de lo normal ya no se recomienda"
+  ],
+  "historial": [
+    {
+      "version": "8.6.3",
+      "novedades": [
+        "Un solo botón «Buscar actualizaciones»: mira en tu ordenador y en GitHub, ya configurado, sin escribir nada",
+        "Al abrir el programa avisa si hay una versión nueva, con sus cambios, y tú decides si actualizar o dejarlo para luego",
+        "La licencia se recuerda: al actualizar o reinstalar ya no pide otra vez el usuario y la contraseña",
+        "Ofertas: se apartan movimientos, esferas, cajas, correas y brazaletes aunque el anuncio diga «reloj», y los que no funcionan",
+        "Ofertas: menos copias baratas; un anuncio muy por debajo de lo normal ya no se recomienda"
+      ]
+    },
+    {
+      "version": "8.5.4",
+      "novedades": [
+        "Las actualizaciones se encuentran solas en GitHub",
+        "El instalador se crea bien, con su ventana de licencia",
+        "La ventana ya no aparece en blanco si se abre el programa mientras está arrancando"
+      ]
+    }
   ]
 }
