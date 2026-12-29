@@ -1,13 +1,31 @@
 {
-  "version": "8.6.4",
-  "archivo": "BuscaRelojesSal-8.6.4.brs",
-  "sha256": "8bff433ec8110c918873d81818190632c29911d38b07f0fe228bcc945adf855a",
+  "version": "8.7.0",
+  "archivo": "BuscaRelojesSal-8.7.0.brs",
+  "sha256": "0dfa4e4774d15bb6a0950de001279014aeb130c8bd18a05489e108a5fe9acdaf",
   "novedades": [
-    "El aviso de versión nueva sale cada vez que se abre el programa, también al volver a abrirlo desde los iconos ocultos",
-    "Ofertas: un Tudor ya no sale al buscar Rolex, y se apartan papeles de garantía y cajas de colección",
-    "Ofertas: las referencias modernas muy por debajo de su precio tienen que demostrar que son auténticas"
+    "Sara busca y aprende tiendas nuevas cuando se lo pides, en el Chat o en Ofertas: «busca tiendas nuevas en Italia», «añade la tienda X», «qué tiendas conoces»",
+    "Ofertas ya viene con 315 tiendas comprobadas (antes 49 en una instalación nueva), ordenadas por países",
+    "Cada versión trae de fábrica lo que Sara ha aprendido en sus estudios",
+    "Contesta primero que sí se pone a ello, y luego busca",
+    "Los resúmenes de lo aprendido ya no repiten frases vacías ni avisos de las tiendas",
+    "Nuevo: cuánto pedir por tu reloj, si aceptar una oferta, si sale a cuenta arreglarlo, cómo negociar, qué hacer si llega roto y los timos al vender",
+    "El botón de volver a la versión anterior lo tienen todos, y explica cuándo se activa",
+    "Busca mejor en internet y encuentra más precios"
   ],
   "historial": [
+    {
+      "version": "8.7.0",
+      "novedades": [
+        "Sara busca y aprende tiendas nuevas cuando se lo pides, en el Chat o en Ofertas: «busca tiendas nuevas en Italia», «añade la tienda X», «qué tiendas conoces»",
+        "Ofertas ya viene con 315 tiendas comprobadas (antes 49 en una instalación nueva), ordenadas por países",
+        "Cada versión trae de fábrica lo que Sara ha aprendido en sus estudios",
+        "Contesta primero que sí se pone a ello, y luego busca",
+        "Los resúmenes de lo aprendido ya no repiten frases vacías ni avisos de las tiendas",
+        "Nuevo: cuánto pedir por tu reloj, si aceptar una oferta, si sale a cuenta arreglarlo, cómo negociar, qué hacer si llega roto y los timos al vender",
+        "El botón de volver a la versión anterior lo tienen todos, y explica cuándo se activa",
+        "Busca mejor en internet y encuentra más precios"
+      ]
+    },
     {
       "version": "8.6.4",
       "novedades": [
