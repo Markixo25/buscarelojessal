@@ -1,20 +1,25 @@
 {
-  "version": "8.10.1",
-  "archivo": "BuscaRelojesSal-8.10.1.brs",
-  "sha256": "a36298734765d4b6ae01c33772c0cd55c998832960604b839b31d84df5a9989b",
+  "version": "8.11.0",
+  "archivo": "BuscaRelojesSal-8.11.0.brs",
+  "sha256": "681d2d76868736129626b7bddd34e1586c48641ba40aa8ded1f71a349d2b97f0",
   "novedades": [
-    "Mis relojes: estadísticas nuevas. Lo gastado, lo cobrado y lo ganado este mes, el mes pasado, este año y en total, con un gráfico mes a mes.",
-    "Mis relojes: ganancia media por reloj, tiempo que tardas en vender, mejor venta, compra más cara y qué marca te deja más dinero.",
-    "Se lo puedes preguntar a Sara: «¿cuánto he gastado este mes?», «dame mis estadísticas», «¿qué marca me deja más?».",
-    "Sara conversa: resume lo hablado, lo explica más fácil, lo acorta, repite lo que dijo y dice de dónde sale cada dato.",
-    "Sara aconseja: qué haría ella, pros y contras, si un precio es bueno, comparar dos relojes y con cuál se quedaría.",
-    "Sara escribe el mensaje para el vendedor y lo cambia: más educado, más corto, con tu oferta o en otro idioma.",
-    "Fotos: si se lee la referencia, el modelo es el de esa referencia y no el de otro reloj parecido.",
-    "Si le dices que la referencia está bien pero el modelo no, conserva la referencia y vuelve a buscar el nombre.",
-    "Respuestas más rápidas: con la ficha completa ya no añade un comentario de relleno.",
-    "Más referencias de Cartier y más palabras de relojería explicadas."
+    "En Ofertas, junto a «Avísame si sale otro o baja de precio», hay un botón «Cancelar el aviso». También vale escribir «cancela el aviso»",
+    "Si mandas una foto y preguntas qué mirar antes de comprarlo, Sara te da la lista de comprobaciones de ese reloj",
+    "Sara escribe el mensaje para el vendedor aunque sea lo primero que le pides",
+    "La lista de qué revisar antes de comprar distingue mejor los relojes de cuarzo",
+    "Los títulos de las conversaciones ya no cortan las palabras por la mitad"
   ],
   "historial": [
+    {
+      "version": "8.11.0",
+      "novedades": [
+        "En Ofertas, junto a «Avísame si sale otro o baja de precio», hay un botón «Cancelar el aviso». También vale escribir «cancela el aviso»",
+        "Si mandas una foto y preguntas qué mirar antes de comprarlo, Sara te da la lista de comprobaciones de ese reloj",
+        "Sara escribe el mensaje para el vendedor aunque sea lo primero que le pides",
+        "La lista de qué revisar antes de comprar distingue mejor los relojes de cuarzo",
+        "Los títulos de las conversaciones ya no cortan las palabras por la mitad"
+      ]
+    },
     {
       "version": "8.10.1",
       "novedades": [
